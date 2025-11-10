@@ -1,0 +1,51 @@
+ARTÍCULOS CIENTÍFICOS - WEB SCRAPING PEPSIC
+=======================================================
+Fuente: http://pepsic.bvsalud.org (PePSIC)
+Método: Web Scraping HTML
+Fecha: 2025-11-10 19:39:07
+Licencia: Acceso Abierto
+
+CATEGORÍA: ANSIEDAD
+-----------------------------------
+1. Base de dados :articlePesquisa :ansiedad [Todos os índices]Referências encontradas :506[refinar]Mostrando:1 .. 10no formato [ISO 690]
+   Autores: Sin autor identificado
+   Fuente: PePSIC (Sin año)
+   Resumen: Base de dados :articlePesquisa :ansiedad [Todos os índices]Referências encontradas :506[refinar]Mostrando:1 .. 10no formato [ISO 690]
+   Enlace: http://pepsic.bvsalud.org#refine
+   Licencia: Acceso Abierto
+
+=======================================================
+
+CATEGORÍA: DEPRESION
+-----------------------------------
+1. Base de dados :articlePesquisa :depression [Todos os índices]Referências encontradas :973[refinar]Mostrando:1 .. 10no formato [ISO 690]
+   Autores: Sin autor identificado
+   Fuente: PePSIC (Sin año)
+   Resumen: Base de dados :articlePesquisa :depression [Todos os índices]Referências encontradas :973[refinar]Mostrando:1 .. 10no formato [ISO 690]
+   Enlace: http://pepsic.bvsalud.org#refine
+   Licencia: Acceso Abierto
+
+=======================================================
+
+CATEGORÍA: TERAPIA
+-----------------------------------
+1. Base de dados :articlePesquisa :terapia [Todos os índices]Referências encontradas :1639[refinar]Mostrando:1 .. 10no formato [ISO 690]
+   Autores: Sin autor identificado
+   Fuente: PePSIC (Sin año)
+   Resumen: Base de dados :articlePesquisa :terapia [Todos os índices]Referências encontradas :1639[refinar]Mostrando:1 .. 10no formato [ISO 690]
+   Enlace: http://pepsic.bvsalud.org#refine
+   Licencia: Acceso Abierto
+
+=======================================================
+
+CATEGORÍA: PSICOLOGIA
+-----------------------------------
+1. Base de dados :articlePesquisa :psicologÃ­a [Todos os índices]Referências encontradas :3[refinar]Mostrando:1 .. 3no formato [ISO 690]
+   Autores: Sin autor identificado
+   Fuente: PePSIC (Sin año)
+   Resumen: Base de dados :articlePesquisa :psicologÃ­a [Todos os índices]Referências encontradas :3[refinar]Mostrando:1 .. 3no formato [ISO 690]
+   Enlace: http://pepsic.bvsalud.org#refine
+   Licencia: Acceso Abierto
+
+=======================================================
+

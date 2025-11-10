@@ -1,0 +1,18 @@
+# PsyNet Material Scraper - Dependencias
+# =====================================
+
+# Web scraping core
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Natural Language Processing
+nltk>=3.8.0
+langdetect>=1.0.9
+
+# Data handling
+sqlite3  # Incluido en Python estándar
+
+# Optional: Para análisis avanzado
+# pandas>=2.0.0
+# numpy>=1.24.0
